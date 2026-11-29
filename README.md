@@ -1,13 +1,12 @@
 <img align="right" width="50%" alt="image_1" src="./assets/radar.svg" />
 
 ### Hi! My name is no-hive.
-#### Six (almost) random facts about me:
+#### Five (almost) random facts about me:
 #### &nbsp;&nbsp;&nbsp; 1 - I build things on Ethereum.
 #### &nbsp;&nbsp;&nbsp; 2 - Solidity was the first language I learned.
-#### &nbsp;&nbsp;&nbsp; 3 - I'm a big fan of sci-fi.
-#### &nbsp;&nbsp;&nbsp; 4 - I really love open-source.
-#### &nbsp;&nbsp;&nbsp; 5 - My dream is an internship at the EF.
-#### &nbsp;&nbsp;&nbsp; 6 - Finally, I have a pretty nice [website](https://no-hive.gwei.limo).
+#### &nbsp;&nbsp;&nbsp; 3 - I'm a huge fan of sci-fi.
+#### &nbsp;&nbsp;&nbsp; 4 - My dream is an internship at the EF.
+#### &nbsp;&nbsp;&nbsp; 5 - Finally, I have a pretty nice [website](https://no-hive.gwei.limo).
 
 <br clear="right">
 
