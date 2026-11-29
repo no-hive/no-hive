@@ -6,7 +6,7 @@
 #### &nbsp;&nbsp;&nbsp; 2 - Solidity was the first language I learned.
 #### &nbsp;&nbsp;&nbsp; 3 - I'm a big fan of sci-fi.
 #### &nbsp;&nbsp;&nbsp; 4 - I really love open-source and non-profit projects.
-#### &nbsp;&nbsp;&nbsp; 5 - My dream is an internship at the Ethereum Foundation.
+#### &nbsp;&nbsp;&nbsp; 5 - My dream is an internship at the EF.
 #### &nbsp;&nbsp;&nbsp; 6 - Finally, I have a pretty nice [website](https://no-hive.gwei.limo).
 
 <br clear="right">
