@@ -1,0 +1,17 @@
+name: Profilescape
+
+on:
+  schedule:
+    - cron: "0 3 * * *" # every day at 03:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: chethandvg/profilescape-languages@v1
+        with:
+          readme: README.md
