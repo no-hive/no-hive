@@ -15,3 +15,4 @@ jobs:
       - uses: chethandvg/profilescape-languages@v1
         with:
           readme: README.md
+          theme: monochrome
