@@ -14,7 +14,9 @@
 
 5 - Finally, I have a pretty nice [website](https://no-hive.gwei.limo).
 
-### Check out my interests on the right and my pinned repos below.
+### Check out my interests on the right, my most used languages and my pinned repos below!
 
 <br clear="right">
 
+<!-- profilescape:start -->
+<!-- profilescape:end -->
